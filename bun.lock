@@ -22,6 +22,7 @@
         "@tanstack/react-router": "^1.171.0",
         "@tanstack/router-devtools": "^1.167.5",
         "@tanstack/router-plugin": "^1.170.1",
+        "clsx": "^2.1.1",
         "lucide-react": "^0.477.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -714,6 +715,8 @@
     "ci-info": ["ci-info@3.9.0", "", {}, "sha512-NIxF55hv4nSqQswkAeiOi1r83xy8JldOFDTWiug55KBu9Jnblncd2U6ViHmYgHf01TPZS77NJBhBMKdWj9HQMQ=="],
 
     "cliui": ["cliui@6.0.0", "", { "dependencies": { "string-width": "^4.2.0", "strip-ansi": "^6.0.0", "wrap-ansi": "^6.2.0" } }, "sha512-t6wbgtoCXvAzst7QgXxJYqPt0usEfbgQdftEPbLL/cvv6HPE5VgvqCuAIDR0NgU52ds6rFwqrgakNLrHEjCbrQ=="],
+
+    "clsx": ["clsx@2.1.1", "", {}, "sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA=="],
 
     "codama": ["codama@1.2.6", "", { "dependencies": { "@codama/cli": "1.0.5", "@codama/errors": "1.2.6", "@codama/nodes": "1.2.6", "@codama/validators": "1.2.6", "@codama/visitors": "1.2.6" }, "bin": { "codama": "bin/cli.cjs" } }, "sha512-2B5u5Ov91rJ0hYvUYqjx73WyceH5xXU5g2sFCu6t+XbzPo4y0Nt7WgyNmk+VcStg1BuxwSc4TSbAjPY89I5a+Q=="],
 
